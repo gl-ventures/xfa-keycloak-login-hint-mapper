@@ -15,6 +15,8 @@ approve it were the same thing.
   (Lars, 2026-12-21: "maybe mention specific people for now instead of
   groups"). GitHub has one such file per repository, so changing an approver
   means a pull request in each of them.
+- This repository keeps the same three approvers. Gijs asked in review to limit
+  it to Lars and Gijs; Lars decided on 2026-12-22 to keep Lars, Gijs and Philip.
 
 ## What is left
 
