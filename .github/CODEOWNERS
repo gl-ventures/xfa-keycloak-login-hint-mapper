@@ -1,0 +1,13 @@
+# Who can approve pull requests in this repository.
+#
+# Every pull request needs an approval from ONE of the people below.
+# Anyone with write access can open a pull request, and anyone can review it,
+# but only an approval from someone listed here allows it to merge.
+# You cannot approve your own pull request.
+#
+# This works together with the "Require review from Code Owners" setting on the
+# main branch. Without that setting, this file only suggests reviewers.
+#
+# "*" means every file. Keep all names on one line: if two lines match
+# the same file, GitHub only uses the last one.
+*  @lvlrt @gijsvl @phxlle
